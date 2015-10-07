@@ -1,4 +1,5 @@
-Welcome to the eawrapper wiki!
+# Overview
+Welcome to the eawrapper wiki! eawrapper provides a wrapper script to ElectricAccelerator emake with common flags and methods to manage history/annotation files.
 
 # ElectricAccelerator Resources
 
