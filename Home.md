@@ -3,13 +3,15 @@ Welcome to the eawrapper wiki! eawrapper provides a wrapper script to ElectricAc
 
 # Files
 This project contains the following files:
-* eawrapper.sh - wrapper script
-* verify.mk - simple makefile to verify ElectricAccelerator environment is working properly
-  *    Example: `./eawrapper.sh -- -f verify.mk`
-* jobcache.mk - simple makefile to verify Jobcache is working properly
-  * Example: `./eawrapper.sh -- -f jobcache.mk`
-* agentMetrics.sh - generate agent side metrics summary file for specified build ID
-  * Example: `./agentMetrics.sh 1234`
+* makefiles
+  * jobcache.mk - simple makefile to verify Jobcache is working properly
+    * Example: `./eawrapper.sh -- -f jobcache.mk`
+  * verify.mk - simple makefile to verify ElectricAccelerator environment is working properly
+    *    Example: `./eawrapper.sh -- -f verify.mk`
+* scripts
+  * agentMetrics.sh - generate agent side metrics summary file for specified build ID
+    * Example: `./agentMetrics.sh 1234`
+  * eawrapper.sh - wrapper script
 
 # Contact Authors
 _**Wrapper script**_
