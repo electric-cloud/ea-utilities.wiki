@@ -8,6 +8,8 @@ This project contains the following files:
   *    Example: `./eawrapper.sh -- -f verify.mk`
 * jobcache.mk - simple makefile to verify Jobcache is working properly
   * Example: `./eawrapper.sh -- -f jobcache.mk`
+* agentMetrics.sh - generate agent side metrics summary file for specified build ID
+  * Example: `./agentMetrics.sh 1234`
 
 # Contact Authors
 _**Wrapper script**_
