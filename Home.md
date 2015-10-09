@@ -25,6 +25,9 @@ _**Jobcache Verification**_
 ## Online Help
 * http://docs.electric-cloud.com/accelerator_doc/AcceleratorIndex.html
 
+## Knowledge Base Articles
+* [Error Codes](https://helpcenter.electric-cloud.com/hc/en-us/articles/202830213-Accelerator-Error-Codes-and-remedial-actions-)
+
 ## Electric Cloud Blog
 * [ElectricAccelerator Agent Metrics, part 1](http://electric-cloud.com/blog/2008/10/digging-into-accelerator-agent-metrics-part-1/)
 * [ElectricAccelerator Agent Metrics, part 2](http://electric-cloud.com/blog/2008/11/electricaccelerator-agent-metrics-part-2/)
