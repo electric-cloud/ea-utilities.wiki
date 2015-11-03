@@ -11,6 +11,8 @@ This project contains the following files:
 * scripts
   * agentMetrics.sh - generate agent side metrics summary file for specified build ID
     * Example: `./agentMetrics.sh 1234`
+  * annodiff.tcl - diffs two annotation files and provides timing deltas
+    * Example: `./annodiff.tcl -format short -comparison better -delta 215 build_40.anno build_51.anno`
   * eawrapper.sh - wrapper script
 
 # Contact Authors
