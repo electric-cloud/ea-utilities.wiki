@@ -15,7 +15,7 @@ This project contains the following files:
   * [eawrapper.sh](eawrapper.sh-manpage) - `emake` wrapper script
 
 # Contact Authors
-_**Wrapper script**_
+_**Scripts**_
 * Ken McKnight ([kmcknight@electric-cloud.com](mailto:kmcknight@electric-cloud.com))
 
 _**Jobcache Verification**_
