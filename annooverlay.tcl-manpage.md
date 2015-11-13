@@ -36,10 +36,10 @@ annooverlay.tcl provides the ability to visualize up to four (4) ElectricAcclera
 
 # OPTIONS
 
-**--annofile &lt;value&gt;**
+**-annofile &lt;value&gt;**
 : Specify full path to overlay output file (default=overlay.anno).
 
-**--utilization**
+**-utilization**
 : Calculates unused cluster utilization as a function of total duration of jobs vs total overlay duration and agent count.
 
 <a id="examples"></a>
