@@ -10,8 +10,7 @@ This project contains the following files:
     *    Example: `./eawrapper.sh -- -f verify.mk`
 * scripts
   * [agentMetrics.sh](agentMetrics.sh-manpage) - generate agent side metrics summary file for specified build ID
-  * annodiff.tcl - diffs two annotation files and provides timing deltas
-    * Example: `./annodiff.tcl -format short -comparison better -delta 215 build_40.anno build_51.anno`
+  * [annodiff.tcl](annodiff.tcl-manpage) - diffs two annotation files and provides timing deltas
   * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay up to 4 annotation files to visualize cluster utilization in ElectricInsight
   * eawrapper.sh - wrapper script
 
