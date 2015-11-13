@@ -13,7 +13,7 @@ This project contains the following files:
     * Example: `./agentMetrics.sh 1234`
   * annodiff.tcl - diffs two annotation files and provides timing deltas
     * Example: `./annodiff.tcl -format short -comparison better -delta 215 build_40.anno build_51.anno`
-  * [annooverlay.tcl](../annooverlay.tcl-manpage) - overlay up to 4 annotation files to visualize cluster utilization in ElectricInsight
+  * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay up to 4 annotation files to visualize cluster utilization in ElectricInsight
   * eawrapper.sh - wrapper script
 
 # Contact Authors
