@@ -8,6 +8,8 @@
 
 * [OPTIONS](#options)
 
+* [EXAMPLES](#examples)
+
 * [AUTHOR](#author)
 
 * [COPYRIGHT NOTICE](#copyright-notice)
@@ -39,6 +41,18 @@ annooverlay.tcl provides the ability to visualize up to four (4) ElectricAcclera
 
 **--utilization**
 : Calculates unused cluster utilization as a function of total duration of jobs vs total overlay duration and agent count.
+
+<a id="examples"></a>
+
+# EXAMPLES
+
+Generate an overlay file that includes information from three annotations:
+
+`./annooverlay.tcl -annofile overlay_build123.anno build1.anno build2.anno build3.anno`
+
+Also include unused cluster utilization percentage:
+
+`./annooverlay.tcl -annofile overlay_build123.anno -utilization build1.anno build2.anno build3.anno`
 
 <a id="author"></a>
 
