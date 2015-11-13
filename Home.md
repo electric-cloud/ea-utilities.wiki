@@ -9,8 +9,7 @@ This project contains the following files:
   * verify.mk - simple makefile to verify ElectricAccelerator environment is working properly
     *    Example: `./eawrapper.sh -- -f verify.mk`
 * scripts
-  * agentMetrics.sh - generate agent side metrics summary file for specified build ID
-    * Example: `./agentMetrics.sh 1234`
+  * [agentMetrics.sh](agentMetrics.sh-manpage - generate agent side metrics summary file for specified build ID
   * annodiff.tcl - diffs two annotation files and provides timing deltas
     * Example: `./annodiff.tcl -format short -comparison better -delta 215 build_40.anno build_51.anno`
   * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay up to 4 annotation files to visualize cluster utilization in ElectricInsight
