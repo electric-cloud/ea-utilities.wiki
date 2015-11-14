@@ -10,8 +10,8 @@ This project contains the following files:
     *    Example: `./eawrapper.sh -- -f verify.mk`
 * scripts
   * [agentMetrics.sh](agentMetrics.sh-manpage) - generate agent side metrics summary file for specified build ID
-  * [annodiff.tcl](annodiff.tcl-manpage) - diffs two annotation files and provides timing deltas
-  * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay annotation files to visualize cluster utilization in ElectricInsight
+  * [annodiff.tcl](annodiff.tcl-manpage) - diffs two annotation files and provides timing deltas ([Screenshot1](https://github.com/electric-cloud/eawrapper/raw/master/images/annodiff_short_example.png)|[Screenshot2](https://github.com/electric-cloud/eawrapper/raw/master/images/annodiff_long_example.png))
+  * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay annotation files to visualize cluster utilization in ElectricInsight ([Screenshot](https://github.com/electric-cloud/eawrapper/raw/master/images/annooverlay_example.png))
   * [eawrapper.sh](eawrapper.sh-manpage) - `emake` wrapper script
 
 # Resources
