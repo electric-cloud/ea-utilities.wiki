@@ -18,19 +18,19 @@
 
 # NAME
 
-annooverlay.tcl - Overlay up to 4 annotation files to visualize cluster usage in ElectricInsight 
+annooverlay.tcl - Overlay up to 8 annotation files to visualize cluster usage in ElectricInsight 
 
 <a id="synopsis"></a>
 
 # SYNOPSIS
 
-annoverlay.tcl [-help] [-annofile value] [-utilization] anno1 [anno2-4]
+annoverlay.tcl [-help] [-annofile value] [-utilization] anno1 [anno2-8]
 
 <a id="description"></a>
 
 # DESCRIPTION
 
-annooverlay.tcl provides the ability to visualize up to four (4) ElectricAcclerator annotation files in ElectricInsight, allowing a user to see how simultaneous emake builds utilize cluster agents.
+annooverlay.tcl provides the ability to visualize up to eight (8) ElectricAcclerator annotation files in ElectricInsight, allowing a user to see how simultaneous emake builds utilize cluster agents.
 
 <a id="options"></a>
 
