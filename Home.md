@@ -13,6 +13,7 @@ This project contains the following files:
   * [annodiff.tcl](annodiff.tcl-manpage) - diffs two annotation files and provides timing deltas ([Screenshot1](https://github.com/electric-cloud/eawrapper/raw/master/images/annodiff_short_example.png)|[Screenshot2](https://github.com/electric-cloud/eawrapper/raw/master/images/annodiff_long_example.png))
   * [annooverlay.tcl](annooverlay.tcl-manpage) - overlay annotation files to visualize cluster utilization in ElectricInsight ([Screenshot](https://github.com/electric-cloud/eawrapper/raw/master/images/annooverlay_example.png))
   * [eawrapper.sh](eawrapper.sh-manpage) - `emake` wrapper script
+  * [plot_mem_usage.sh](plot_mem_usage.sh-manpage) - plot memory usage of `emake` from data produced by `--emake-debug=m` option ([Screenshot](https://github.com/electric-cloud/eawrapper/raw/master/images/plot_mem_usage_example.png))
 
 # Resources
 
