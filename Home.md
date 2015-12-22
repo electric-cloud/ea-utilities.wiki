@@ -1,5 +1,5 @@
 # Overview
-Welcome to the eawrapper wiki! eawrapper provides a wrapper script to ElectricAccelerator emake with common flags and methods to manage history/annotation files. There are also several other utilities based on the ElectricAccelerator platform.
+Welcome to the ea-utilities wiki! ea-utilities provides utilities for ElectricAccelerator, including a wrapper to emake with common flags and methods to manage history/annotation files. There are also several other utilities based on the ElectricAccelerator platform.
 
 # Files
 This project contains the following files:
