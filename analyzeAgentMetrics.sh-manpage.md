@@ -18,19 +18,19 @@
 
 # NAME
 
-agentMetrics.sh - Generate agent side metrics summary file for specified build ID 
+analyzeAgentMetrics.sh - Generate rankings summary for agent side metrics
 
 <a id="synopsis"></a>
 
 # SYNOPSIS
 
-agentMetrics.sh buildId
+analyzeAgentMetrics.sh metricsFile
 
 <a id="description"></a>
 
 # DESCRIPTION
 
-agentMetrics.sh automates the process of generating agent side metrics.
+analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on values provided in Eric Melski's blogs about agent metrics. See [Resources] topic for links to the blogs.
 
 <a id="options"></a>
 
@@ -42,21 +42,21 @@ none
 
 # EXAMPLES
 
-Generate agent side metrics for build 1234:
+Generate rankings for agent side metrics summary file:
 
-`./agentMetrics.sh 1234`
+`./analyzeAgentMetrics.sh build35.agentsum`
 
 <a id="author"></a>
 
 # AUTHOR
 
-agentMetrics.sh was written by Ken McKnight &lt;kmcknight (at sign) electric-cloud.com&gt;
+analyzeAgentMetrics.sh was written by Ken McKnight &lt;kmcknight (at sign) electric-cloud.com&gt;
 
 <a id="copyright-notice"></a>
 
 # COPYRIGHT NOTICE
 
-Copyright (c) 2015 Ken McKnight
+Copyright (c) 2016 Ken McKnight
 
 All rights reserved.
 
