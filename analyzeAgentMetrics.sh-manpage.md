@@ -30,7 +30,7 @@ analyzeAgentMetrics.sh metricsFile
 
 # DESCRIPTION
 
-analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on values provided in Eric Melski's blogs about agent metrics. See [Resources] topic for links to the blogs.
+analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on values provided in Eric Melski's blogs about agent metrics. See [Resources](Resources) topic for links to the blogs.
 
 <a id="options"></a>
 
