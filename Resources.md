@@ -1,8 +1,8 @@
 # ElectricAccelerator Resources
 
 ## Online Help
-* [Home Page](http://docs.electric-cloud.com)
-* http://docs.electric-cloud.com/accelerator_doc/AcceleratorIndex.html
+* [ElectricAccelerator Doc Home Page](http://docs.electric-cloud.com/accelerator_doc/AcceleratorIndex.html)
+* [Annotation File Format](http://docs.electric-cloud.com/accelerator_doc/AnnotationGuide/HTML5/AnnotationGuide.htm)
 
 ## Knowledge Base Articles
 * [Home Page](https://helpcenter.electric-cloud.com/hc/en-us/sections/200516893-Accelerator-KB)
