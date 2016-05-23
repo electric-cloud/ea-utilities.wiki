@@ -36,8 +36,17 @@ analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on
 
 # OPTIONS
 
+**-a**
+: Specify all analysis options (same as -ou).
+
 **-d &lt;dstMetricsSummary&gt;**
 : Side by side diff of two agent metrics summary files.
+
+**-o**
+: Specify overall time usage performance analysis.
+
+**-u**
+: Specify usage record performance analysis.
 
 <a id="examples"></a>
 
