@@ -36,7 +36,8 @@ analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on
 
 # OPTIONS
 
-none
+**-d &lt;dstMetricsSummary&gt;**
+: Side by side diff of two agent metrics summary files.
 
 <a id="examples"></a>
 
