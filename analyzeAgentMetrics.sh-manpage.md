@@ -24,7 +24,7 @@ analyzeAgentMetrics.sh - Generate rankings summary for agent side metrics
 
 # SYNOPSIS
 
-analyzeAgentMetrics.sh metricsFile
+analyzeAgentMetrics.sh [-ahou] [-f file] metricsFile
 
 <a id="description"></a>
 
@@ -37,24 +37,34 @@ analyzeAgentMetrics.sh provides a summary ranking of agent side metrics based on
 # OPTIONS
 
 **-a**
-: Specify all analysis options (same as -ou).
+: Specify all analysis options (same as -bou).
 
-**-d &lt;dstMetricsSummary&gt;**
-: Side by side diff of two agent metrics summary files.
+**-b**
+: Bandwidth performance analysis (with -f, compare values against second file).
+
+**-d**
+: Side by side diff (must also specify -f).
+
+**-f &lt;file&gt;**
+: Specify second file for two agent metrics summary file analysis.
 
 **-o**
-: Specify overall time usage performance analysis.
+: Overall time usage performance analysis (with -f, compare values against second file).
 
 **-u**
-: Specify usage record performance analysis.
+: Usage record performance analysis (with -f, compare values against second file).
 
 <a id="examples"></a>
 
 # EXAMPLES
 
-Generate rankings for agent side metrics summary file:
+Generate all rankings for agent side metrics summary file:
 
-`./analyzeAgentMetrics.sh build35.agentsum`
+`./analyzeAgentMetrics.sh -a build35.agentsum`
+
+Generate side by side diff of two metrics files:
+
+`./analyzeAgentMetrics.sh -df build36.agentsum build35.agentsum`
 
 <a id="author"></a>
 
